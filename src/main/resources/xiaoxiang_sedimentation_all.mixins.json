@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.xiaoxiang.sedimentationall.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "SedimentationAllMixin",
+    "SedimentationStageAccess",
+    "SedimentationPillMixin",
+    "CultivationPillFeedbackMixin",
+    "GulpPillLimitMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "CultivationPoolButtonMixin"
+  ]
+}

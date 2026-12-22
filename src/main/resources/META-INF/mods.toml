@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+authors = "Fang-yu-rui"
+modId = "xiaoxiang_sedimentation_all"
+version = "1.9.0-local.1"
+displayName = "小翔修仙附属：万道归元"
+
+[[dependencies.xiaoxiang_sedimentation_all]]
+modId = "xiaoxiang_cultivation"
+mandatory = true
+versionRange = "[0.3.377]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xiaoxiang_sedimentation_all]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.xiaoxiang_sedimentation_all]]
+modId = "forge"
+mandatory = true
+versionRange = "[47.4.23,48)"
+ordering = "AFTER"
+side = "BOTH"

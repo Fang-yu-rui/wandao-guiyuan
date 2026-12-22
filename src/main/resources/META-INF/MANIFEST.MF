@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+MixinConfigs: xiaoxiang_sedimentation_all.mixins.json
+
